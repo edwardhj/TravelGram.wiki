@@ -5,8 +5,8 @@
 ## A Registered User has Access to the Following:
 
 ### Clips
-* Watch all clips (public)
-* Watch all clips of users the user follows
+* View all clips (public)
+* View all clips of users the user follows
 * Create a clip
 * Edit a clip
 * Delete a clip
