@@ -1,4 +1,4 @@
-## TravelTok Wiki
+## TravelGram Wiki
 
 ### These wikis have detailed information on various aspects of this full-stack application including, but not limited to:
 1. Database Schema
